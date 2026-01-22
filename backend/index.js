@@ -21,7 +21,7 @@ app.use(express.json());
 
 // Data pools (random picks). You can customize these.
 const fortunes = [
-  "You will debug it in 5 minutes... after 55 minutes of panic.",
+  "You will debug it in 10 minutes... after 50 minutes of panic.",
   "Your next commit will be clean and meaningful.",
   "A bug will disappear when you add one console.log().",
   "You passed the vibe check today. 😎",
